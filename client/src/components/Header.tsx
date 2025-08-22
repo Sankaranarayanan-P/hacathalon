@@ -7,7 +7,7 @@ const Header: React.FC<HeaderProps> = ({
   title = "Your App",
   logoUrl,
   logoAlt = "Logo",
-  navigation = [],
+  
   companyName = "Accutron Inc.",
   companyLogoUrl,
   className = "",
