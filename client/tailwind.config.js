@@ -5,7 +5,13 @@ export default {
     './src/**/*.{js,ts,jsx,tsx}'
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        'header-bg': '#010842',
+        'header-text': '#ffffff',
+        'header-accent': '#4F46E5',
+      },
+    },
   },
   plugins: [],
 };

@@ -5,6 +5,9 @@
 /* Custom CSS variables or global resets */
 :root {
   --brand-primary: #2563eb;
+  --header-bg: #010842;
+  --header-text: #ffffff;
+  --header-accent: #4F46E5;
 }
 
 body {
